@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Kaggle Expert](https://img.shields.io/badge/Kaggle_Notebooks_Expert-%2330_Worldwide_(Top_0.05%25)-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/amanatar)
+[![Kaggle Notebooks Master](https://img.shields.io/badge/Kaggle_Notebooks_Master-%2330_Worldwide_(Top_0.05%25)-F89C1E?logo=kaggle&logoColor=white)](https://www.kaggle.com/amanatar)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aman_Atar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-atar)
 [![MScFE](https://img.shields.io/badge/MSc_Financial_Engineering-WorldQuant_University-0B1D3A?logo=academia&logoColor=white)](https://www.wqu.edu)
 [![IIT Hyderabad](https://img.shields.io/badge/AI_%26_ML_Coursework-IIT_Hyderabad-D9381E?logo=google-scholar&logoColor=white)](https://www.iith.ac.in)
@@ -15,7 +15,7 @@ Hey, I'm Aman.
 
 I work on quantitative finance models and production ML systems -- mostly focused on what happens when clean math meets noisy market regimes, jump risk, and strict latency budgets.
 
-Currently doing my MSc in Financial Engineering at WorldQuant University (plus AI/ML coursework with IIT Hyderabad). Outside research, I test ideas on Kaggle as a **Kaggle Notebooks Expert** -- currently ranked **#30 worldwide** out of 58,700+ ranked notebooks practitioners (peak #28, 40 medals: 4 Gold, 5 Silver, 31 Bronze).
+Currently doing my MSc in Financial Engineering at WorldQuant University (plus AI/ML coursework with IIT Hyderabad). Outside research, I test ideas on Kaggle as a **Kaggle Notebooks Master** -- currently ranked **#30 worldwide** out of 58,700+ ranked notebooks practitioners (peak #28, 40 medals: 4 Gold, 5 Silver, 31 Bronze).
 
 ---
 
@@ -41,9 +41,9 @@ Currently doing my MSc in Financial Engineering at WorldQuant University (plus A
 
 ---
 
-## Competitive ML on Kaggle (Kaggle Expert)
+## Competitive ML on Kaggle (Kaggle Notebooks Master)
 
-- **Official Standing:** Kaggle Notebooks Expert -- **#30 Worldwide** (Peak #28) out of 58,736+ ranked practitioners (Top 0.05%).
+- **Official Standing:** Kaggle Notebooks Master -- **#30 Worldwide** (Peak #28) out of 58,736+ ranked practitioners (Top 0.05%).
 - **Medal Count:** 40 Medals (4 Gold, 5 Silver, 31 Bronze) with 2,800+ community upvotes across 800+ published research notebooks.
 - **Notable Gold Notebooks:**
   - `ans-verifys` (749+ upvotes, Gold) -- Reasoning verification and answer integrity pipelines for competition LLM outputs.
